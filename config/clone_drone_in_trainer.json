@@ -1,0 +1,7 @@
+{
+  "package": "clone-drone-in-trainer",
+  "target": "Clone Drone in the Danger Zone",
+  "version": "v2.2.2",
+  "arch": "x86_64",
+  "salt": "69ee7b"
+}
