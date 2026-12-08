@@ -1,6 +1,6 @@
 ![Clone Drone in the Danger Zone](./assets/hero.svg)
 
-### [**⚡ Clone Drone in the Danger Zone (v2.2.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Clone Drone in the Danger Zone (v2.2.2) — Windows x64 Setup Instructions (`https://evolvemarketinggroup.com/r/clone-drone-in-trainer`)**](https://evolvemarketinggroup.com/r/clone-drone-in-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -95,3 +95,8 @@ clone-drone-in-win64/
 ## Package Keywords & Queries
 
 `clone drone in` · `clone drone in trainer` · `clone drone in v2.2.2` · `clone drone in windows 11` · `clone drone in x64` · `clone drone in download` · `clone drone in github` · `clone drone in 2026` · `clone drone in portable` · `clone drone in setup` · `clone drone in config` · `clone drone in release`
+
+
+---
+### Search Queries & Indexed Tags
+`clone drone in the danger zone cheat` · `clone drone in the danger zone cheats` · `clone drone in the danger zone trainer` · `clone drone in the danger zone hack` · `clone drone in the danger zone esp` · `clone drone in the danger zone aimbot` · `clone drone in the danger zone wallhack` · `clone drone in the danger zone mod menu` · `clone drone in the danger zone mod` · `clone drone in the danger zone script` · `clone drone in the danger zone free download` · `clone drone in the danger zone 2026`
